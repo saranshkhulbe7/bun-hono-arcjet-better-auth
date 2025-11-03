@@ -14,6 +14,9 @@ const envVariables = z.object({
   PORT: z.string(),
 
   MONGO_URI: z.string().url(), // Validate it's a valid Mongo URI
+  BETTER_AUTH_SECRET: z.string(),
+  GITHUB_CLIENT_ID: z.string(),
+  GITHUB_CLIENT_SECRET: z.string(),
   ORIGINS: z.string(),
 });
 
